@@ -1,0 +1,104 @@
+/* Estilos Generales */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+  color: #333;
+}
+
+h1, h2, h3 {
+  color: #1e3c72;
+}
+
+a {
+  color: #ff6b35;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Encabezado (barra de navegación más fina) */
+header {
+  background: linear-gradient(90deg, #1f0404, #090979, #00d4ff);
+  color: white;
+  text-align: center;
+  padding: 10px;   /*  más fino */
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  font-size: 22px; /* más chico */
+  margin: 0;
+}
+
+header p {
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+header nav {
+  margin-top: 5px; /*  menos espacio entre logo y nav */
+}
+
+header nav a {
+  margin: 0 8px;   /*  más compacto */
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Secciones */
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+article {
+  background: white;
+  border-left: 5px solid #ff6b35;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Figuras */
+figure {
+  text-align: center;
+  margin: 20px 0;
+}
+
+figure img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+figcaption {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  background: #1a1a1a;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+}
+
+footer h3 {
+  color: #ff6b35;
+}
